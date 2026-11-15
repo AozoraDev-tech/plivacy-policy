@@ -12,7 +12,7 @@ Google Play Console に共通ポリシーとして登録可能な全アプリ対
 
 ---
 
-## 📱 Android アプリ個別ポリシー一覧 (全36本対応)
+## 📱 Android アプリ個別ポリシー一覧 (全39本対応)
 
 ### 🛠️ エンジニア・開発実務特訓＆ツールシリーズ
 * **036** [cURLコードジェネレータ (CurlForge)](./android-curl-converter.html) — `com.kawanova.curlforge`
@@ -36,7 +36,10 @@ Google Play Console に共通ポリシーとして登録可能な全アプリ対
 * **011** [Python 3 エンジニア：基礎知識](./Python3-Basic.html) — `com.kawanova.python3basic`
 * **012** [Python 3 エンジニア：実務・応用](./Python3-Practical.html) — `com.kawanova.python3practical`
 
-### 🎓 国家試験・クラウド・宅建資格シリーズ
+### 🎓 国家試験・クラウド・宅建・語学・AI資格シリーズ
+* **040** [JLPT Drill N5-N1（日本語能力試験対策ドリル）](./android-jlpt-drill.html) — `com.kawanova.jlptdrill`
+* **038** [生成AIパスポート 突破ドリル](./android-genai-passport-drill.html) — `com.kawanova.genaipassportdrill`
+* **037** [英検準2級プラス](./android-eiken-pre2plus-drill.html) — `com.kawanova.eikenpre2plusdrill`
 * **028** [宅建士 過去問ドリル](./android-takken-drill.html) — `com.kawanova.takkendrill`
 * **026** [情報セキュリティマネジメント超入門 (SG Drill)](./android-sg-drill.html) — `com.kawanova.sgdrill`
 * **024** [AWS クラウドプラクティショナー CLF-C02](./android-aws-clf-drill.html) — `com.kawanova.awsclf`
