@@ -12,7 +12,7 @@ Google Play Console に共通ポリシーとして登録可能な全アプリ対
 
 ---
 
-## 📱 Android アプリ個別ポリシー一覧 (全39本対応)
+## 📱 Android アプリ個別ポリシー一覧 (全40本対応)
 
 ### 🛠️ エンジニア・開発実務特訓＆ツールシリーズ
 * **036** [cURLコードジェネレータ (CurlForge)](./android-curl-converter.html) — `com.kawanova.curlforge`
@@ -49,6 +49,7 @@ Google Play Console に共通ポリシーとして登録可能な全アプリ対
 * **002** [ITパスポート 過去問](./IT-Passport.html) — `com.kawanova.itpassport`
 
 ### 💼 ビジネス・ライフスタイル＆クリエイター
+* **041** [ビジネス中国語ドリル](./android-chinesebizdrill.html) — `com.kawanova.chinesebizdrill`
 * **001** [簿記3級 仕訳ミニドリル](./android-boki-journal-drill.html) — `com.kawanova.bokijournal`
 * **003** [らくフォトAI](./android-rakuphotoai.html) — `com.kawanova.rakuphotoai`
 * **004** [わんぽアラート (Wanpo Alert)](./WanpoAlert.html) — `com.kawanova.wanpo_alert`
