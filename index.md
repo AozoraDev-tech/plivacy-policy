@@ -79,3 +79,4 @@ Google Play Console に共通ポリシーとして登録可能な全アプリ対
 | 命名規則 | `https://kawanova.github.io/privacy-policy/android-{slug}.html` |
 * [Android — JFT-Basic 日本語A2ドリル](./android-jft-basic-drill.html) — com.kawanova.jftbasicdrill
 * [Android — 簿記2級 仕訳ミニドリル](./android-boki2-journal-drill.html) — com.kawanova.boki2journal
+* [Android — 衛生管理者 一種・二種 特訓ドリル](./android-eisei-kanrisha-drill.html) — com.kawanova.eiseikanrishadrill
