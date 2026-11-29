@@ -77,3 +77,4 @@ Google Play Console に共通ポリシーとして登録可能な全アプリ対
 | 公開 URL（トップ） | `https://kawanova.github.io/privacy-policy/` |
 | 共通ポリシー | `https://kawanova.github.io/privacy-policy/android-common.html` |
 | 命名規則 | `https://kawanova.github.io/privacy-policy/android-{slug}.html` |
+* [Android — JFT-Basic 日本語A2ドリル](./android-jft-basic-drill.html) — com.kawanova.jftbasicdrill
